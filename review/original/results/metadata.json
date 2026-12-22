@@ -1,0 +1,17 @@
+{
+  "best": "Random forest",
+  "best_config": {
+    "model": "RF"
+  },
+  "threshold": 0.20999999999999996,
+  "seed": 42,
+  "bootstrap_train_iterations": 300,
+  "bootstrap_test_iterations": 5000,
+  "versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.7.2",
+    "imbalanced-learn": "0.14.0"
+  }
+}
