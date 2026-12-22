@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this software and the source datasets you use. See README.md for dataset references."
+type: software
+title: "Credit-Risk Screening Under Fixed Review Capacity: Reproducibility Package"
+authors:
+  - family-names: Rout
+    given-names: Somyaranjan
+  - family-names: Sharif
+    given-names: Md. Haidar
+version: "0.1.0"
+license: MIT
