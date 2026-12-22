@@ -1,0 +1,11 @@
+# Numerical stack recorded by the original analysis in results/metadata.json
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.16.3
+scikit-learn==1.7.2
+imbalanced-learn==0.14.0
+# The original run did not record versions for the following dependencies
+matplotlib
+threadpoolctl
+pillow
+reportlab
