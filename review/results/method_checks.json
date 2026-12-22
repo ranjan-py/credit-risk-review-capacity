@@ -1,0 +1,6 @@
+{
+  "threshold": 0.20999999999999996,
+  "matched_decisions": 200,
+  "target_encoder_folds": 5,
+  "max_abs_target_encoding_ap_difference": 0.0
+}

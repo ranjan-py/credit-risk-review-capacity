@@ -1,0 +1,20 @@
+{
+  "input_sha256": {
+    "credit.lisp": "c3cb5d2223ff02075fd3bbd0593a7e26293a181d485887ea00c2063f26faf820",
+    "australian.dat": "3abe5af151afa50b999a9ba21cbc884e80d80a4050b716cf88b34a2e6ecb731c",
+    "Taiwan.csv": "a0f0ab49d6326671d6cd83be5c88dcf18007025fe9a53ecd699119c871176ca1"
+  },
+  "cohort_mcnemar_p": {
+    "Germany": 1.0,
+    "Australia": 0.8238029479980469,
+    "Japan": 0.5,
+    "Taiwan": 0.013233607758826281
+  },
+  "holm_across_four": {
+    "Taiwan": 0.052934431035305124,
+    "Japan": 1.0,
+    "Australia": 1.0,
+    "Germany": 1.0
+  },
+  "outer_folds": 15
+}
