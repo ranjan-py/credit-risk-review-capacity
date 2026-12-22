@@ -1,0 +1,10 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.5.4",
+  "pandas": "3.1.1",
+  "sklearn": "1.9.1",
+  "scipy": "1.18.1",
+  "bootstrap_seed": 12112026,
+  "bootstrap_replicates": 10000,
+  "primary_capacity_percent": 20
+}
