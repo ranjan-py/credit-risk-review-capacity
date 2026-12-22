@@ -1,0 +1,52 @@
+Running sources.py
+{'Australia': {'n': 690, 'fields_including_label': 15, 'incomplete_rows': 0, 'label_0': 383, 'label_1': 307, 'upstream_affected_rows_per_doc': 37}, 'Japan': {'n': 125, 'tenure_facts': 124, 'missing_tenure': ['s15'], 'explicit_zero_tenure': 16}, 'hashes_checked': 7, 'matched_mirror_objects': 4}
+Running capacity.py
+Running external.py
+Running training_bootstrap.py
+Running resampling.py
+Running legacy_inference.py
+Running validation.py
+Running verify.py
+Verified split, exact queues, classification costs, 40 resampling folds, 300 OOB forest results,
+10,000 paired case resamples, 10 original bootstrap intervals and the original paired tests.
+Running verify_revision.py
+Verified external input hashes, case-level queues, all primary metrics, equal-capacity counts and paired tests.
+Running figures.py
+Running plot_calibration.py
+Running taiwan_capacity.py
+Running notebook.py
+Running folds.py
+All fold identities, calibration estimates, cutoffs and 45 nested rows passed.
+Running independent.py
+dataset  rate  slots  RF  LR  shared  rf_only  lr_only  delta  lo  hi   fisher  mcnemar  holm5    holm4
+  Germany     5     10   9   7       6        4        2      2  -1   4 0.428571 0.687500    1.0      NaN
+  Germany    10     20  15  15      14        5        5      0  -3   3 1.000000 1.000000    1.0      NaN
+  Germany    20     40  28  27      31        4        3      1  -4   5 1.000000 1.000000    1.0 1.000000
+  Germany    30     60  34  35      44        4        5     -1  -6   4 1.000000 1.000000    1.0      NaN
+  Germany    40     80  38  37      65        4        3      1  -5   7 1.000000 1.000000    1.0      NaN
+Australia    20     27  27  25      16       11        9      2   0   5      NaN 0.823803    NaN 1.000000
+    Japan    20      5   1   3       3        0        2     -2  -4   0      NaN 0.500000    NaN 1.000000
+   Taiwan     5    300 227 221     205       67       61      6  -7  19      NaN      NaN    NaN      NaN
+   Taiwan    10    600 407 408     512       47       48     -1 -13  14      NaN      NaN    NaN      NaN
+   Taiwan    20   1200 680 653    1057       69       42     27  11  45      NaN 0.013234    NaN 0.052934
+   Taiwan    30   1800 826 796    1475       82       52     30  10  51      NaN      NaN    NaN      NaN
+   Taiwan    40   2400 927 906    1925       92       71     21  -2  45      NaN      NaN    NaN      NaN
+Running tables.py
+rows  cells  passed
+table                     
+1         7     35      35
+2         6     36      36
+3         6     36      36
+4         5     35      35
+5        10     20      20
+6         3     18      18
+7         5     40      40
+8         8     56      56
+9         4     20      20
+10        7     56      56
+Empty DataFrame
+Columns: [table, row, field, printed, recomputed, match]
+Index: []
+Training resamples, nested selection counts and threshold limits passed.
+All numeric table checks passed. File-level differences to inspect:
+['results/external_queues.csv', 'figures/capacity_intervals.pdf', 'figures/reliability.pdf', 'figures/review_queues.pdf']

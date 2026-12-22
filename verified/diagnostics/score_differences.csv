@@ -1,0 +1,9 @@
+dataset,model,n,max_abs_difference,identical_order
+Germany,RF,200,0.0,True
+Germany,LR,200,3.102299576118739e-07,True
+Australia,RF,138,0.0,True
+Australia,LR,138,0.0,True
+Japan,RF,25,0.0,True
+Japan,LR,25,0.0,True
+Taiwan,RF,6000,0.0,True
+Taiwan,LR,6000,9.701358216762657e-09,True

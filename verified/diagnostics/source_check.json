@@ -1,0 +1,20 @@
+{
+  "Australia": {
+    "n": 690,
+    "fields_including_label": 15,
+    "incomplete_rows": 0,
+    "label_0": 383,
+    "label_1": 307,
+    "upstream_affected_rows_per_doc": 37
+  },
+  "Japan": {
+    "n": 125,
+    "tenure_facts": 124,
+    "missing_tenure": [
+      "s15"
+    ],
+    "explicit_zero_tenure": 16
+  },
+  "hashes_checked": 7,
+  "matched_mirror_objects": 4
+}

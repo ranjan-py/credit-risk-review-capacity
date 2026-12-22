@@ -1,0 +1,12 @@
+1000 records, 200 held out, 60 adverse outcomes.
+Dataset SHA-256: 5f363343f356ca38a0236baab849e472846399b2176ccc5bd686483dd8a7562f
+Selected threshold: 0.210 from 181 candidates.
+Random forest           AUC 0.767   AP 0.636   FN  7   FP  81   cost 0.580
+Random forest at 0.5    AUC 0.767   AP 0.636   FN 37   FP   9   cost 0.970
+Logistic reference      AUC 0.753   AP 0.597   FN 33   FP  14   cost 0.895
+Always nondefault       AUC 0.500   AP 0.300   FN 60   FP   0   cost 1.500
+Every count and metric matched the corresponding archived holdout row.
+Random forest 1.9.1 AUC 0.767261905, AP 0.636116153, max difference 0
+Logistic reference 1.9.1 AUC 0.753095238, AP 0.596778090, max difference 3.10229958e-07
+Read comparison.png
+Read confusion.png

@@ -1,0 +1,7 @@
+training,median,s15_role
+development,5.0,train
+OOF 1,5.0,validation
+OOF 2,5.0,train
+OOF 3,5.0,train
+OOF 4,5.0,train
+OOF 5,5.0,train
